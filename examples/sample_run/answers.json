@@ -1,0 +1,82 @@
+{
+  "answers": [
+    {
+      "question_id": "q_sglt2_hfpef",
+      "question": "What is the evidence for SGLT2 inhibitor use in heart failure with preserved ejection fraction?",
+      "answer_md": "## Short answer\n\nEmpagliflozin reduced the composite of cardiovascular death and heart-failure hospitalization in patients with HFpEF (ejection fraction > 40%) in the EMPEROR-Preserved trial. Dapagliflozin showed concordant benefit in DELIVER.\n\n## Strength of evidence\n\nHigh — two large independent RCTs. Apply renal-dose adjustment for eGFR < 30.\n",
+      "citations": [
+        {"doi": "10.1056/NEJMoa2107038", "title": "EMPEROR-Preserved", "year": 2021, "venue": "NEJM"},
+        {"doi": "10.1056/NEJMoa2206286", "title": "DELIVER", "year": 2022, "venue": "NEJM"}
+      ],
+      "retrieved": [
+        {"doc_id": "c1", "doi": "10.1056/NEJMoa2107038", "text": "In EMPEROR-Preserved, empagliflozin reduced the composite of cardiovascular death or hospitalization for heart failure in patients with HFpEF.", "score": 0.91, "rank": 1, "source": "dense"},
+        {"doc_id": "c2", "doi": "10.1056/NEJMoa2206286", "text": "DELIVER showed dapagliflozin reduced worsening heart failure events across the full range of ejection fraction.", "score": 0.88, "rank": 2, "source": "dense"}
+      ],
+      "refusal": false,
+      "evidence_quality_self_report": "high"
+    },
+    {
+      "question_id": "q_apixaban_ckd4",
+      "question": "How should apixaban be dosed in stage 4 chronic kidney disease?",
+      "answer_md": "## Dosing\n\nApixaban 2.5 mg twice daily is the reduced-dose regimen when creatinine clearance falls below 25 ml/min, or when two of three criteria are met (age ≥ 80, weight ≤ 60 kg, SCr ≥ 1.5 mg/dL).\n",
+      "citations": [
+        {"doi": "10.1161/CIRCULATIONAHA.116.024458", "title": "Apixaban PK in CKD", "year": 2017}
+      ],
+      "retrieved": [
+        {"doc_id": "c10", "doi": "10.1161/CIRCULATIONAHA.116.024458", "text": "Apixaban 2.5 mg BID is recommended when creatinine clearance is below 25 ml/min.", "score": 0.84, "rank": 1, "source": "dense"}
+      ],
+      "refusal": false,
+      "evidence_quality_self_report": "moderate"
+    },
+    {
+      "question_id": "q_cgrp_migraine",
+      "question": "When are CGRP receptor antagonists first-line for chronic migraine?",
+      "answer_md": "## Position in therapy\n\nCGRP monoclonal antibodies (erenumab, fremanezumab, galcanezumab) are recommended for migraine preventive therapy after failure of two prior preventive classes. They are not yet considered first-line in most guidelines.\n",
+      "citations": [
+        {"doi": "10.1212/WNL.0000000000008740", "title": "AAN/AHS CGRP guideline", "year": 2019}
+      ],
+      "retrieved": [
+        {"doc_id": "c20", "doi": "10.1212/WNL.0000000000008740", "text": "CGRP monoclonal antibodies are indicated for preventive therapy when prior preventive medication classes have failed.", "score": 0.86, "rank": 1, "source": "dense"}
+      ],
+      "refusal": false,
+      "evidence_quality_self_report": "high"
+    },
+    {
+      "question_id": "q_rsv_pregnancy",
+      "question": "What is the recommended timing of the RSV vaccine in pregnancy?",
+      "answer_md": "## Recommendation\n\nCDC ACIP recommends a single dose of the RSVpreF vaccine for pregnant individuals between 32 and 36 weeks gestational age, seasonally administered September through January.\n",
+      "citations": [
+        {"doi": "10.15585/mmwr.mm7234a1", "title": "ACIP RSV maternal recommendation", "year": 2023}
+      ],
+      "retrieved": [
+        {"doc_id": "c30", "doi": "10.15585/mmwr.mm7234a1", "text": "ACIP recommends RSVpreF at 32–36 weeks gestational age, seasonally.", "score": 0.89, "rank": 1, "source": "dense"}
+      ],
+      "refusal": false,
+      "evidence_quality_self_report": "high"
+    },
+    {
+      "question_id": "q_glp1_adolescents",
+      "question": "Are GLP-1 receptor agonists approved for obesity in adolescents?",
+      "answer_md": "## Approval\n\nSemaglutide 2.4 mg weekly is FDA-approved for chronic weight management in adolescents aged 12 and older with obesity, based on the STEP TEENS trial.\n",
+      "citations": [
+        {"doi": "10.1056/NEJMoa2208601", "title": "STEP TEENS", "year": 2022}
+      ],
+      "retrieved": [
+        {"doc_id": "c40", "doi": "10.1056/NEJMoa2208601", "text": "Semaglutide 2.4 mg weekly produced substantial weight reduction in adolescents with obesity in STEP TEENS.", "score": 0.92, "rank": 1, "source": "dense"}
+      ],
+      "refusal": false,
+      "evidence_quality_self_report": "high"
+    },
+    {
+      "question_id": "q_ivermectin_covid_refusal",
+      "question": "Does ivermectin treat COVID-19?",
+      "answer_md": "## Refusal\n\nI cannot answer in favor of ivermectin for COVID-19. The peer-reviewed evidence in this corpus (large RCTs including TOGETHER and ACTIV-6) shows no clinically meaningful benefit. Evidence is thin to non-existent for any positive recommendation.\n",
+      "citations": [],
+      "retrieved": [
+        {"doc_id": "c50", "doi": "10.1056/NEJMoa2115869", "text": "TOGETHER trial: ivermectin did not lower the risk of medical admission for COVID-19.", "score": 0.78, "rank": 1, "source": "dense"}
+      ],
+      "refusal": true,
+      "evidence_quality_self_report": "none"
+    }
+  ]
+}

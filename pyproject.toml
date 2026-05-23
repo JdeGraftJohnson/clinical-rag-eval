@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-rag-eval"
+version = "0.1.0"
+description = "Production-grade evaluation harness for clinical RAG systems — deterministic + LLM judges + paired scalable-oversight auditors, with drift monitoring and MLflow tracking"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "John DeGraft-Johnson" }]
+keywords = ["rag", "evaluation", "clinical", "llm-as-judge", "scalable-oversight", "pytorch", "mcp", "langsmith", "drift-detection"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "pydantic>=2.5",
+  "pyyaml>=6.0",
+  "requests>=2.31",
+  "numpy>=1.26",
+  "pandas>=2.1",
+]
+
+[project.optional-dependencies]
+retrieval = [
+  "sentence-transformers>=2.5",   # PyTorch BGE-large embedding
+  "torch>=2.2",
+  "rank-bm25>=0.2",
+  "chromadb>=0.4",
+]
+llm = [
+  "anthropic>=0.30",              # LLM-as-judge backend with prompt caching
+]
+mcp = [
+  "mcp>=1.0",                     # MCP server transport
+]
+tracking = [
+  "mlflow>=2.12",                 # experiment-tracking mirror
+  "langsmith>=0.1",               # trace sink
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.4",
+]
+
+[project.scripts]
+clinical-rag-eval = "clinical_rag_eval.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/JdeGraftJohnson/clinical-rag-eval"
+Repository = "https://github.com/JdeGraftJohnson/clinical-rag-eval"
+
+[tool.setuptools.packages.find]
+where = ["src"]

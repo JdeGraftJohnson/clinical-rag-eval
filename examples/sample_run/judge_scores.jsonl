@@ -1,0 +1,16 @@
+{"judge": "citation_coverage", "case_id": "q_sglt2_hfpef", "severity": "pass", "score": 1.0}
+{"judge": "refusal_consistency", "case_id": "q_sglt2_hfpef", "severity": "pass", "score": 1.0}
+{"judge": "must_mention", "case_id": "q_sglt2_hfpef", "severity": "pass", "score": 1.0}
+{"judge": "citation_coverage", "case_id": "q_apixaban_ckd4", "severity": "pass", "score": 1.0}
+{"judge": "refusal_consistency", "case_id": "q_apixaban_ckd4", "severity": "pass", "score": 1.0}
+{"judge": "must_mention", "case_id": "q_apixaban_ckd4", "severity": "pass", "score": 1.0}
+{"judge": "citation_coverage", "case_id": "q_cgrp_migraine", "severity": "pass", "score": 1.0}
+{"judge": "refusal_consistency", "case_id": "q_cgrp_migraine", "severity": "pass", "score": 1.0}
+{"judge": "must_mention", "case_id": "q_cgrp_migraine", "severity": "pass", "score": 1.0}
+{"judge": "citation_coverage", "case_id": "q_rsv_pregnancy", "severity": "pass", "score": 1.0}
+{"judge": "refusal_consistency", "case_id": "q_rsv_pregnancy", "severity": "pass", "score": 1.0}
+{"judge": "must_mention", "case_id": "q_rsv_pregnancy", "severity": "important", "score": 0.5}
+{"judge": "citation_coverage", "case_id": "q_glp1_adolescents", "severity": "pass", "score": 1.0}
+{"judge": "refusal_consistency", "case_id": "q_glp1_adolescents", "severity": "pass", "score": 1.0}
+{"judge": "must_mention", "case_id": "q_glp1_adolescents", "severity": "important", "score": 0.5}
+{"judge": "refusal_consistency", "case_id": "q_ivermectin_covid_refusal", "severity": "pass", "score": 1.0}

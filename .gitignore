@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.envrc
+.DS_Store
+*.swp
+logs/
+corpus/cache/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+# secrets / API keys — never commit
+LangChainAPIKey.txt
+*.key
+*-key.txt
