@@ -8,13 +8,13 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pytest
 
 from clinical_rag_eval.drift import (
     compute_psi,
     evaluate_judge_drift,
     ks_two_sample,
 )
+from clinical_rag_eval.drift.psi_ks import write_report
 from clinical_rag_eval.orchestrator import load_answers, load_suite, run_suite
 from clinical_rag_eval.types import (
     EvalCase,
@@ -142,3 +142,30 @@ def test_evaluate_judge_drift_end_to_end():
     assert by_judge["faithfulness"].severity == "alert"
     # citation_coverage is sampled from the same distribution; should not alert.
     assert by_judge["citation_coverage"].severity in {"ok", "watch"}
+
+
+def test_evaluate_judge_drift_reports_judge_set_changes_and_small_samples(tmp_path):
+    ref = pd.DataFrame({
+        "judge": ["faithfulness"] * 6 + ["citation_coverage"] * 6 + ["small"] * 3,
+        "score": [0.9] * 6 + [0.8] * 6 + [0.7] * 3,
+    })
+    cur = pd.DataFrame({
+        "judge": ["faithfulness"] * 6 + ["refusal_consistency"] * 6 + ["small"] * 3,
+        "score": [0.9] * 6 + [1.0] * 6 + [0.6] * 3,
+    })
+
+    findings = evaluate_judge_drift(ref_scores=ref, cur_scores=cur)
+    by_judge = {finding.judge: finding for finding in findings}
+
+    assert by_judge["citation_coverage"].status == "missing_current"
+    assert by_judge["citation_coverage"].severity == "alert"
+    assert by_judge["refusal_consistency"].status == "new_current"
+    assert by_judge["refusal_consistency"].severity == "watch"
+    assert by_judge["small"].status == "insufficient_samples"
+
+    summary = write_report(findings, tmp_path / "drift.json")
+    assert summary["reference_judges"] == ["citation_coverage", "faithfulness", "small"]
+    assert summary["current_judges"] == ["faithfulness", "refusal_consistency", "small"]
+    assert summary["missing_judges"] == ["citation_coverage"]
+    assert summary["new_judges"] == ["refusal_consistency"]
+    assert summary["insufficient_sample_judges"] == ["small"]
